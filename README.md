@@ -8,7 +8,7 @@
 hermes skills install https://raw.githubusercontent.com/fliklab/gpters-hermes-post-skill/main/SKILL.md
 ```
 
-### Hermes에게 요청해서 설치
+### 또는 Hermes에게 요청해서 설치
 
 ```text
 아래 주소의 skill을 설치해줘.
