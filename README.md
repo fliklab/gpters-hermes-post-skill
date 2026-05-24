@@ -5,13 +5,13 @@
 ### Hermes 명령어로 설치
 
 ```bash
-hermes chat -q "https://github.com/fliklab/gpters-hermes-post-skill 의 skill을 설치해줘."
+hermes skills install https://raw.githubusercontent.com/fliklab/gpters-hermes-post-skill/main/SKILL.md
 ```
 
 ### Hermes에게 요청해서 설치
 
 ```text
-https://github.com/fliklab/gpters-hermes-post-skill 의 skill을 설치해줘.
+https://raw.githubusercontent.com/fliklab/gpters-hermes-post-skill/main/SKILL.md 의 skill을 설치해줘.
 ```
 
 ## 원본/참고 skill
